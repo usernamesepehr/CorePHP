@@ -1,0 +1,93 @@
+<?php 
+
+function str_studly($string)
+{
+    return str_replace(' ', '', ucwords(str_replace(['-', '_'], ' ', $string)));
+}
+
+if (!isset($argv[1]) || !isset($argv[2]) || !isset($argv[3])) {
+    echo "Usage:\n";
+    echo "  CorePHP create controller Test\n";
+    echo "  CorePHP create model Admin\n";
+    echo "  CorePHP create service Admin\n";
+    exit;
+}
+
+$command = $argv[1];
+$type = strtolower($argv[2]);
+$name = $argv[3];
+
+if ($command !== 'create' || !$name) {
+    echo "Invalid usage. Example: CorePHP create model Test\n";
+    exit;
+}
+
+$class = str_studly($name);
+$root = __DIR__;
+
+switch($type) {
+case 'model':
+    $path = "$root/App/Models/{$class}Model.php";
+    $content = <<<PHP
+<?php
+
+namespace App\Models;
+
+class {$class}Model extends Model {
+
+}
+PHP;
+    break;
+case 'service':
+    $path = "$root/Services/{$class}Service.php";
+    $content = <<<PHP
+<?php
+
+namespace Services;
+
+class {$class}Service extends Service {
+
+}
+PHP;
+    break;
+case 'controller':
+    $path = "$root/App/Controllers/{$class}Controller.php";
+    $content = <<<PHP
+<?php
+
+namespace App\Controllers;
+
+class {$class}Controller extends Controller {
+
+}
+PHP;
+          break;
+case 'middleware':        
+    $path = "$root/App/Middlewares/{$class}Middleware.php";
+    $content = <<<PHP
+<?php
+
+namespace App\Middlewares;
+
+class {$class}Middleware implements MiddlewareInterface {
+    public function handle()
+    {
+
+    }
+}
+PHP;    
+          break;
+          default:
+            echo "invalid {$type}, valids: Model, Service, Controller, Middleware";
+            exit;
+}
+
+
+if(file_exists($path)){
+    $type = ucfirst($type);
+    echo "{$class}{$type} already created";
+    exit;
+}
+
+file_put_contents($path, $content);
+echo "✅ $type: $path Created \n";

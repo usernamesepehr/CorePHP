@@ -1,0 +1,58 @@
+[
+    {
+        "id": "316ed2",
+        "time": "2025-08-09 17-19-22",
+        "content": "error: Trying to access array offset on null online: 22, in file: C:\\wamp64\\www\\CorePHP\\Core\\Router.php",
+        "type": "error",
+        "uri": "\/"
+    },
+    {
+        "id": "aac6e6",
+        "time": "2025-08-09 17-20-25",
+        "content": "error: Trying to access array offset on null online: 22, in file: C:\\wamp64\\www\\CorePHP\\Core\\Router.php",
+        "type": "error",
+        "uri": "\/"
+    },
+    {
+        "id": "994b48",
+        "time": "2025-08-09 17-21-06",
+        "content": "error: Trying to access array offset on null online: 22, in file: C:\\wamp64\\www\\CorePHP\\Core\\Router.php",
+        "type": "error",
+        "uri": "\/"
+    },
+    {
+        "id": "8d018e",
+        "time": "2025-08-09 17-21-07",
+        "content": "error: Trying to access array offset on null online: 22, in file: C:\\wamp64\\www\\CorePHP\\Core\\Router.php",
+        "type": "error",
+        "uri": "\/"
+    },
+    {
+        "id": "e03dbe",
+        "time": "2025-08-09 17-21-44",
+        "content": "error: Trying to access array offset on null online: 22, in file: C:\\wamp64\\www\\CorePHP\\Core\\Router.php",
+        "type": "error",
+        "uri": "\/favicon.ico"
+    },
+    {
+        "id": "769e3e",
+        "time": "2025-08-09 17-22-07",
+        "content": "error: Array to string conversion online: 25, in file: C:\\wamp64\\www\\CorePHP\\Core\\Router.php",
+        "type": "error",
+        "uri": "\/p"
+    },
+    {
+        "id": "5aabd9",
+        "time": "2025-08-09 17-22-22",
+        "content": "error: Trying to access array offset on null online: 22, in file: C:\\wamp64\\www\\CorePHP\\Core\\Router.php",
+        "type": "error",
+        "uri": "\/favicon.ico"
+    },
+    {
+        "id": "2da0bc",
+        "time": "2025-08-09 17-24-45",
+        "content": "error: Trying to access array offset on null online: 22, in file: C:\\wamp64\\www\\CorePHP\\Core\\Router.php",
+        "type": "error",
+        "uri": "\/favicon.ico"
+    }
+]
